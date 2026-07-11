@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta Information -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PhishShield | Cybersecurity Awareness Platform</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="p.css">
+</head>
+
+<body>
+    <div class="background-blur"></div>
+
+    <!-- ===================== HEADER ===================== -->
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h2>PhishShield</h2>
+
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#types">Types</a></li>
+
+                <li><a href="#checker">URL Checker</a></li>
+
+                <li><a href="#quiz">Quiz</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <button id="darkModeBtn">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+    </header>
+
+
+
+    <!-- ===================== HERO SECTION ===================== -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="tag">
+
+                Cybersecurity Awareness Platform
+
+            </span>
+
+            <h1>
+
+                Stay One Click Ahead of
+
+                <span>Phishing Attacks</span>
+
+            </h1>
+
+            <p>
+
+                Learn how hackers trick users using fake emails, malicious websites,
+                SMS scams, and social engineering attacks.
+
+                Practice identifying phishing attempts through interactive lessons,
+                quizzes, and security tools.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#checker" class="btn-primary">
+
+                    Analyze URL
+
+                </a>
+
+                <a href="#quiz" class="btn-secondary">
+
+                    Take Quiz
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="cyber-security.png"
+                alt="Cyber Security Illustration">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===================== STATISTICS ===================== -->
+
+    <section class="stats">
+
+        <div class="card">
+
+            <i class="fa-solid fa-envelope-open-text"></i>
+
+            <h2>3.4B+</h2>
+
+            <p>Spam Emails Sent Daily</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+            <h2><h2 class="counter" data-target="90">0</h2></h2>
+
+            <p>Cyber Attacks Start with Phishing</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-user-shield"></i>
+
+            <h2><h2 class="counter" data-target="95">0</h2></h2>
+
+            <p>Human Error Causes Security Incidents</p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===================== ABOUT ===================== -->
+
+    <section id="about" class="about">
+
+        <h2>
+
+            What is Phishing?
+
+        </h2>
+
+        <p>
+
+            Phishing is a cyberattack where attackers impersonate trusted organizations
+            to steal sensitive information like usernames, passwords, OTPs, banking
+            details, and personal data.
+
+        </p>
+
+        <div class="about-grid">
+
+            <div class="info-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <h3>Email Phishing</h3>
+
+                <p>
+
+                    Fake emails pretending to be banks,
+                    shopping websites, or government agencies.
+
+                </p>
+
+            </div>
+
+            <div class="info-box">
+
+                <i class="fa-solid fa-mobile-screen-button"></i>
+
+                <h3>Smishing</h3>
+
+                <p>
+
+                    Fraudulent SMS messages containing
+                    malicious links.
+
+                </p>
+
+            </div>
+
+            <div class="info-box">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <h3>Vishing</h3>
+
+                <p>
+
+                    Voice phishing using fake customer
+                    support or banking calls.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===================== URL CHECKER ===================== -->
+
+    <section id="checker" class="checker">
+
+        <h2>
+
+            URL Risk Checker
+
+        </h2>
+
+        <p>
+
+            Enter a website URL to perform a basic educational phishing analysis.
+
+        </p>
+
+        <div class="checker-box">
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="https://example.com">
+
+            <button id="analyzeBtn">
+
+                Analyze URL
+
+            </button>
+
+        </div>
+
+        <div id="result"></div>
+
+    </section>
+
+
+
+    <!-- ===================== QUIZ ===================== -->
+
+    <!-- ================= QUIZ SECTION ================= -->
+
+<section class="quiz-section" id="quiz">
+
+    <!-- Start Screen -->
+
+    <div class="start-screen" id="startScreen">
+
+        <i class="fa-solid fa-shield-halved quiz-icon"></i>
+
+        <h2>Cybersecurity Phishing Awareness Quiz</h2>
+
+        <p>
+
+            Test your knowledge about phishing attacks.
+
+            There are <strong>15 Questions</strong>.
+
+            Passing Score: <strong>60%</strong>
+
+        </p>
+
+        <button id="startBtn">
+
+            Start Quiz
+
+        </button>
+
+    </div>
+
+
+    <!-- Quiz Container -->
+
+    <div class="quiz-container" id="quizContainer">
+
+        <!-- Progress -->
+
+        <div class="progress-area">
+
+            <div class="progress-text">
+
+                <span id="questionCount">
+
+                    Question 1 / 15
+
+                </span>
+
+                <span id="scoreCount">
+
+                    Score : 0
+
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div class="progress"></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Question -->
+
+        <h2 id="question">
+
+            Question Here
+
+        </h2>
+
+
+        <!-- Options -->
+
+        <div class="option-list">
+
+        </div>
+
+
+        <!-- Buttons -->
+
+        <div class="quiz-footer">
+
+            <button id="nextBtn">
+
+                Next Question →
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Result Screen -->
+
+    <div class="result-box" id="resultBox">
+
+        <i class="fa-solid fa-award trophy"></i>
+
+        <h2>Quiz Completed!</h2>
+
+        <h3 id="finalScore">
+
+            12 / 15
+
+        </h3>
+
+        <p id="resultMessage">
+
+            Excellent!
+
+        </p>
+
+        <button id="restartBtn">
+
+            Try Again
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+    <!-- ===================== CONTACT ===================== -->
+
+    <section id="contact" class="contact">
+
+        <h2>
+
+            About the Developer
+
+        </h2>
+
+        <p>
+
+            Hi! I'm <strong>Guneet Chaudhary</strong>,
+            an aspiring Cybersecurity Analyst passionate
+            about digital security, ethical hacking,
+            and security awareness.
+
+        </p>
+
+        <div class="social">
+
+            <a href="#">
+
+                <i class="fab fa-linkedin"></i>
+
+            </a>
+
+            <a href="#">
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+            <a href="#">
+
+                <i class="fa-solid fa-envelope"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+    <!-- ===================== ABOUT DEVELOPER ===================== -->
+
+<section class="developer" id="developer">
+
+    <h2>About the Developer</h2>
+
+    <div class="developer-card">
+
+        <img src="image.jpg">
+
+        <div class="developer-info">
+
+            <h3>Guneet Chaudhary</h3>
+
+            <p>
+                Aspiring Cybersecurity Analyst passionate about cybersecurity,
+                ethical hacking, network security, vulnerability assessment,
+                and SOC operations.
+
+                I developed <strong>PhishShield</strong> to educate users about
+                phishing attacks while improving my practical skills in
+                HTML, CSS, JavaScript, and cybersecurity.
+            </p>
+
+            <div class="social-links">
+
+                <a href="https://www.linkedin.com/in/guneet-chaudhary-60368833b/" target="_blank">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+
+                <a href="YOUR_GITHUB_URL" target="_blank">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- ===================== FOOTER ===================== -->
+
+    <footer>
+
+    <div class="footer-content">
+
+        <h2>PhishShield</h2>
+
+        <p>
+
+            An Interactive Cybersecurity Awareness Platform
+            developed to educate users about phishing attacks.
+
+        </p>
+
+        <div class="footer-links">
+
+            <a href="YOUR_LINKEDIN_URL" target="_blank">
+
+                <i class="fab fa-linkedin"></i>
+
+            </a>
+
+            <a href="YOUR_GITHUB_URL" target="_blank">
+
+                <i class="fab fa-github"></i>
+
+            </a>
+
+            <a href="mailto:YOUR_EMAIL">
+
+                <i class="fas fa-envelope"></i>
+
+            </a>
+
+        </div>
+
+        <p>
+
+            © 2026 Guneet Chaudhary | All Rights Reserved
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+    <script src="quiz.js"></script>
+
+</body>
+
+</html>
